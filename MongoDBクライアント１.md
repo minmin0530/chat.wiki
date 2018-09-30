@@ -1,4 +1,4 @@
-## MongoDBクライアント
+## mongodb
 MongoDBのクライアントは有名なのが２つあって、  
 **mongodb** と  
 **mongoose** です。  
