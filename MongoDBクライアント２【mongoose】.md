@@ -40,6 +40,7 @@ saveTest();
 別ターミナルを開いて、 `mongod` でMongoDBを走らせます。  
 そして、 **index2.js** を作った方のターミナルで `node index2.js` を実行すると num: 789, name: ‘xyz’ が表示されると思います。
   
+  
 mongodbクライアントと違う点はasync awaitを使っている箇所です。  
 async await を使うと処理が完全に終わるのを待ってくれます。  
 mongoose の save は少し処理が終わるのが遅いので、先に find が走ってしまいます、それを防ぐためにasync awaitを使っています。
