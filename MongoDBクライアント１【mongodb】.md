@@ -36,4 +36,4 @@ MongoClient.connect(url, (err, client) => {
 ```
 このように書きます。  
 別ターミナルを開いて、 `mongod` でMongoDBを走らせます。  
-そして、 `index.js` を作った方のターミナルで `node index.js` を実行すると num: 123, name: ‘abc’ が表示されると思います。
+そして、 **index.js** を作った方のターミナルで `node index.js` を実行すると num: 123, name: ‘abc’ が表示されると思います。
