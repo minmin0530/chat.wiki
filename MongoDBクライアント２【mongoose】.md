@@ -4,8 +4,8 @@ mongodb と
 mongoose です。  
 今回は、 mongooseクライアントの使い方を説明します。  
 適当なディレクトリを作り、その中で  
-npm install mongoose でインストールします。  
-そして index2.js ファイルを作り、その中に  
+`npm install mongoose` でインストールします。  
+そして **index2.js** ファイルを作り、その中に  
 ```
 const mongoose = require('mongoose');
 const con = mongoose.connect('mongodb://localhost/login');
