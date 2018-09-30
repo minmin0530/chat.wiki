@@ -2,7 +2,7 @@
 MongoDBのクライアントは有名なのが２つあって、  
 mongodb と  
 mongoose です。  
-まず、 mongooseクライアントから使い方を説明します。  
+今回は、 mongooseクライアントの使い方を説明します。  
 適当なディレクトリを作り、その中で  
 npm install mongoose でインストールします。  
 そして index2.js ファイルを作り、その中に  
