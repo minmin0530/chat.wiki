@@ -38,4 +38,4 @@ saveTest();
 ```
 このように書きます。  
 別ターミナルを開いて、 mongod でMongoDBを走らせます。  
-そして、 index2.js を作った方のターミナルで node index2.js を実行すると num: 789, name: ‘xyz’ が表示されると思います。
+そして、 **index2.js** を作った方のターミナルで `node index2.js` を実行すると num: 789, name: ‘xyz’ が表示されると思います。
