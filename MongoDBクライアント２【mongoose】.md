@@ -44,4 +44,5 @@ saveTest();
 
 mongodbクライアントと違う点はasync awaitを使っている箇所です。  
 async await を使うと処理が完全に終わるのを待ってくれます。  
-mongoose の save は少し処理が終わるのが遅いので、先に find が走ってしまいます、それを防ぐためにasync awaitを使っています。
+mongoose の save は少し処理が終わるのが遅いので、先に find が走ってしまいます、それを防ぐためにasync awaitを使っています。  
+これは非同期で保存処理をしているためで、非同期な部分を同期的にしてくれるのがasync awaitの特徴です。
